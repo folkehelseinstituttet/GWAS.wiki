@@ -1,1 +1,9 @@
-Welcome to the GWAS wiki!
+# GWAS data 
+## MoBa 
+
+
+# GWAS projects
+## Ongoing projects
+
+## Finished projects
+Include a list of publications here
